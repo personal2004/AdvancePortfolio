@@ -64,7 +64,7 @@
 
   /* ---------- 3D skills sphere: spins on its own, drag to turn it ---------- */
   const ob = $('#orbit');
-  if (ob && !reading) {
+  if (ob) {
     const W = ['JavaScript', 'TypeScript', 'Python', 'React.js', 'Next.js', 'Node.js', 'Express.js', 'MongoDB', 'HTML', 'CSS', 'Machine Learning', 'Deep Learning', 'RAG', 'Agentic AI', 'Git', 'GitHub', 'MERN Stack', 'Training'];
     const els = W.map(t => { const e = document.createElement('span'); e.textContent = t; ob.appendChild(e); return e; });
     const n = W.length, P = W.map((_, i) => { const y = 1 - i / (n - 1) * 2, r = Math.sqrt(1 - y * y), a = i * 2.39996; return [Math.cos(a) * r, y, Math.sin(a) * r]; });
